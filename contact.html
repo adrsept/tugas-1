@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pesan Kopi</title>
+    <style>
+            * {
+                margin: 0;
+                padding: 0;
+                box-sizing: border-box;
+            }
+
+            body {
+                background-color: rgb(47, 113, 134);
+                font-family: Arial, sans-serif;
+            }
+
+            nav {
+                background-color: rgb(30, 80, 100);
+                padding: 15px 20px;
+                color: white;
+            }
+
+            nav a {
+                color: white;
+                margin-right: 20px;
+                text-decoration: none;
+            }
+
+            header {
+                background-color: rgb(40, 100, 120);
+                color: white;
+                padding: 30px 20px;
+            }
+
+            main {
+                padding: 20px;
+            }
+
+            .menu-container {
+                display: grid;
+                grid-template-columns: 1fr 1fr;
+                gap: 20px;
+                max-width: 800px;
+                margin: 20px 0;
+            }
+
+            @media (max-width: 300px) {
+                .menu-container {
+                    grid-template-columns: 1fr;
+                }
+            }
+
+            .menu-column {
+                background-color: white;
+                padding: 20px;
+                border-radius: 5px;
+            }
+
+            table {
+                border-collapse: collapse;
+                width: 100%;
+            }
+
+            table th, table td {
+                border: 1px solid #ddd;
+                padding: 10px;
+                text-align: left;
+            }
+
+            table th {
+                background-color: rgb(47, 113, 134);
+                color: white;
+            }
+
+            img {
+                margin-top: 20px;
+                max-width: 100%;
+                height: auto;
+            }
+
+            .form-container {
+                background-color: white;
+                max-width: 500px;
+                margin: 20px auto;
+                padding: 30px;
+                border-radius: 5px;
+            }
+
+            .form-container h2 {
+                margin-bottom: 20px;
+                color: rgb(47, 113, 134);
+            }
+
+            form {
+                display: flex;
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            label {
+                font-weight: bold;
+                color: rgb(47, 113, 134);
+            }
+
+            input, select, textarea {
+                padding: 10px;
+                border: 1px solid #ddd;
+                border-radius: 4px;
+                font-family: Arial, sans-serif;
+            }
+
+            button {
+                padding: 10px;
+                background-color: rgb(47, 113, 134);
+                color: white;
+                border: none;
+                border-radius: 4px;
+                cursor: pointer;
+                font-weight: bold;
+            }
+
+            button:hover {
+                background-color: rgb(30, 80, 100);
+            }
+    </style>
+</head>
+<body>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="menu.html">Menu</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+
+    <header>
+        <h1>Hubungi Kami</h1>
+    </header>
+
+    <main>
+        <div class="form-container">
+            <h2>☕ Pesan Kopi</h2>
+            <form>
+            <label for="nama">Nama:</label>
+            <input type="text" id="nama" name="nama" required placeholder="Masukkan nama Anda">
+            
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" required placeholder="Masukkan email Anda">
+            
+            <label for="telepon">No. Telepon:</label>
+            <input type="tel" id="telepon" name="telepon" required placeholder="Masukkan nomor telepon">
+            
+            <label for="jenis-kopi">Jenis Kopi:</label>
+            <select id="jenis-kopi" name="jenis-kopi" required>
+                <option value="">-- Pilih Kopi --</option>
+                <option value="espresso">Espresso</option>
+                <option value="latte">Latte</option>
+                <option value="cappuccino">Cappuccino</option>
+                <option value="americano">Americano</option>
+                <option value="mocha">Mocha</option>
+                <option value="kopi-hitam">Kopi Hitam</option>
+            </select>
+            
+            <label for="ukuran">Ukuran:</label>
+            <select id="ukuran" name="ukuran" required>
+                <option value="">-- Pilih Ukuran --</option>
+                <option value="kecil">Kecil</option>
+                <option value="sedang">Sedang</option>
+                <option value="besar">Besar</option>
+            </select>
+            
+            <label for="jumlah">Jumlah:</label>
+            <input type="number" id="jumlah" name="jumlah" min="1" value="1" required>
+            
+            <label for="catatan">Catatan:</label>
+            <textarea id="catatan" name="catatan" rows="3" placeholder="Tambahkan catatan khusus..."></textarea>
+            
+            <button type="submit">Kirim Pesanan</button>
+            </form>
+        </div>
+    </main>
+</body>
+</html>
